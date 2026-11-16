@@ -1,4 +1,7 @@
 export const MARKETING_ROUTES = [
+  "/blog/otricatelnyy-avans-avito-chto-proverit",
+  "/blog/padenie-kontaktov-avito-posle-sokrashcheniya-razmeshcheniya",
+  "/blog/kak-vybrat-avitologa-dlya-bolshogo-kataloga",
   "/blog/opyt-avito-agentstva-v-vashey-nishe",
   "/blog/svyaz-s-avitologom-vremya-otveta-srochnye-zadachi",
   "/blog/prodlevat-li-vedenie-avito",
@@ -77,6 +80,9 @@ export const CURRENT_LEGAL_ROUTES = [
 export const ACTIVE_ROUTES = [...MARKETING_ROUTES, ...CURRENT_LEGAL_ROUTES];
 
 export const NEW_CONTENT_ROUTES = [
+  "/blog/otricatelnyy-avans-avito-chto-proverit",
+  "/blog/padenie-kontaktov-avito-posle-sokrashcheniya-razmeshcheniya",
+  "/blog/kak-vybrat-avitologa-dlya-bolshogo-kataloga",
   "/blog/opyt-avito-agentstva-v-vashey-nishe",
   "/blog/svyaz-s-avitologom-vremya-otveta-srochnye-zadachi",
   "/blog/prodlevat-li-vedenie-avito",

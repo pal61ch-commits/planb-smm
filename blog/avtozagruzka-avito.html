@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Автозагрузка Авито: подготовка фида, отчёт и снятие объявлений | Plan B</title>
-<meta name="description" content="Как подготовить и проверить фид Авито, связать старые объявления, прочитать отчёт и безопасно снять или вернуть товар по его ID.">
+<title>Автозагрузка Авито: фид, XML-шаблон и обязательные поля | Plan B</title>
+<meta name="description" content="Подготовка фида Авито: поля и XML-шаблон категории «Стулья» на 23 ноября 2026 года, проверка фото, отчёт и возврат снятой позиции.">
 <link rel="canonical" href="https://planb-prodvizhenie.ru/blog/avtozagruzka-avito">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -14,19 +14,19 @@
 <meta property="og:site_name" content="Plan B — продвижение на Авито">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://planb-prodvizhenie.ru/blog/avtozagruzka-avito">
-<meta property="og:title" content="Автозагрузка Авито: подготовка фида, отчёт и снятие объявлений | Plan B">
-<meta property="og:description" content="Как подготовить и проверить фид Авито, связать старые объявления, прочитать отчёт и безопасно снять или вернуть товар по его ID.">
+<meta property="og:title" content="Автозагрузка Авито: фид, XML-шаблон и обязательные поля | Plan B">
+<meta property="og:description" content="Подготовка фида Авито: поля и XML-шаблон категории «Стулья» на 23 ноября 2026 года, проверка фото, отчёт и возврат снятой позиции.">
 <meta property="og:image" content="https://planb-prodvizhenie.ru/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Автозагрузка Авито: подготовка фида, отчёт и снятие объявлений | Plan B">
-<meta name="twitter:description" content="Как подготовить и проверить фид Авито, связать старые объявления, прочитать отчёт и безопасно снять или вернуть товар по его ID.">
+<meta name="twitter:title" content="Автозагрузка Авито: фид, XML-шаблон и обязательные поля | Plan B">
+<meta name="twitter:description" content="Подготовка фида Авито: поля и XML-шаблон категории «Стулья» на 23 ноября 2026 года, проверка фото, отчёт и возврат снятой позиции.">
 <meta name="twitter:image" content="https://planb-prodvizhenie.ru/og-image.jpg">
 <link rel="stylesheet" href="/assets/scrollcraft.css">
 <link rel="stylesheet" href="/assets/page.css">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://planb-prodvizhenie.ru/blog/avtozagruzka-avito#post", "headline": "Автозагрузка Авито: как подготовить и проверить фид", "description": "Как подготовить и проверить фид Авито, связать старые объявления, прочитать отчёт и безопасно снять или вернуть товар по его ID.", "image": "https://planb-prodvizhenie.ru/og-image.jpg", "inLanguage": "ru", "datePublished": "2026-07-16", "dateModified": "2026-11-16", "author": {"@type": "Organization", "name": "Plan B", "url": "https://planb-prodvizhenie.ru/"}, "publisher": {"@id": "https://planb-prodvizhenie.ru/#business"}, "mainEntityOfPage": "https://planb-prodvizhenie.ru/blog/avtozagruzka-avito"}, {"@type": "FAQPage", "@id": "https://planb-prodvizhenie.ru/blog/avtozagruzka-avito#faq", "mainEntity": [{"@type": "Question", "name": "Есть ли один набор обязательных XML-полей для всех категорий?", "acceptedAnswer": {"@type": "Answer", "text": "Используйте действующий шаблон своей категории. Рабочая таблица из статьи объясняет организацию данных и не является схемой импорта Авито."}}, {"@type": "Question", "name": "Можно отправлять только изменённые строки?", "acceptedAnswer": {"@type": "Answer", "text": "Для объявлений под управлением автозагрузки исключение позиции из файла снимает её с публикации. Если правите только несколько карточек, оставьте в полном файле остальные позиции, которые должны продолжать показываться."}}, {"@type": "Question", "name": "Успешная обработка означает, что всё опубликовано?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте результат каждой позиции в отчёте и откройте карточки на площадке. Отправка, обработка и доступная покупателю публикация являются разными этапами."}}, {"@type": "Question", "name": "Как подготовить восстановление после ошибки?", "acceptedAnswer": {"@type": "Answer", "text": "Сохраните исходные данные, файл, расписание и список карточек. Если позицию сняли удалением из фида, верните её с прежним ID. После обработки проверьте результат в отчёте и откройте карточку."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://planb-prodvizhenie.ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://planb-prodvizhenie.ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Автозагрузка Авито: как подготовить и проверить фид", "item": "https://planb-prodvizhenie.ru/blog/avtozagruzka-avito"}]}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://planb-prodvizhenie.ru/blog/avtozagruzka-avito#post", "headline": "Автозагрузка Авито: как подготовить и проверить фид", "description": "Подготовка фида Авито: поля и XML-шаблон категории «Стулья» на 23 ноября 2026 года, проверка фото, отчёт и возврат снятой позиции.", "image": "https://planb-prodvizhenie.ru/og-image.jpg", "inLanguage": "ru", "datePublished": "2026-07-16", "dateModified": "2026-11-23", "author": {"@type": "Organization", "name": "Plan B", "url": "https://planb-prodvizhenie.ru/"}, "publisher": {"@id": "https://planb-prodvizhenie.ru/#business"}, "mainEntityOfPage": "https://planb-prodvizhenie.ru/blog/avtozagruzka-avito"}, {"@type": "FAQPage", "@id": "https://planb-prodvizhenie.ru/blog/avtozagruzka-avito#faq", "mainEntity": [{"@type": "Question", "name": "Есть ли один набор обязательных XML-полей для всех категорий?", "acceptedAnswer": {"@type": "Answer", "text": "Используйте действующий шаблон выбранной ветки. В статье разобраны поля категории «Стулья» на 23 ноября 2026 года и показан сокращённый пустой XML-каркас для заполнения фактическими данными."}}, {"@type": "Question", "name": "Можно отправлять только изменённые строки?", "acceptedAnswer": {"@type": "Answer", "text": "Для объявлений под управлением автозагрузки исключение позиции из файла снимает её с публикации. Если правите только несколько карточек, оставьте в полном файле остальные позиции, которые должны продолжать показываться."}}, {"@type": "Question", "name": "Успешная обработка означает, что всё опубликовано?", "acceptedAnswer": {"@type": "Answer", "text": "Проверьте результат каждой позиции в отчёте и откройте карточки на площадке. Отправка, обработка и доступная покупателю публикация являются разными этапами."}}, {"@type": "Question", "name": "Как подготовить восстановление после ошибки?", "acceptedAnswer": {"@type": "Answer", "text": "Сохраните исходные данные, файл, расписание и список карточек. Если позицию сняли удалением из фида, верните её с прежним ID. После обработки проверьте результат в отчёте и откройте карточку."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://planb-prodvizhenie.ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://planb-prodvizhenie.ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Автозагрузка Авито: как подготовить и проверить фид", "item": "https://planb-prodvizhenie.ru/blog/avtozagruzka-avito"}]}]}
 </script>
 <script src="/assets/analytics-consent.js"></script>
 <link rel="stylesheet" href="/assets/site-depth.css">
@@ -36,12 +36,12 @@
 
 
 <style id="article-patterns">.content table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;line-height:1.5}.content th,.content td{padding:10px 8px;border:1px solid var(--gb2);text-align:left;vertical-align:top;overflow-wrap:anywhere}.content th{color:var(--yellow);background:rgba(245,196,0,.07)}.content pre{max-width:100%;overflow-x:auto;padding:16px;border:1px solid var(--gb2);border-radius:12px;font-size:13px;line-height:1.6;background:rgba(255,255,255,.025)}.content p code{overflow-wrap:anywhere}.content figure{background:rgba(255,255,255,.025)}.content figcaption{font-size:15px;line-height:1.6;color:#dcdcd6}</style>
-<meta name="planb:content-id" content="ct_b3c36b1063f947c3">
+<style id="weekly-mobile-heading">@media(max-width:700px){.wrap > .phead h1{font-size:clamp(28px,8vw,34px);line-height:1.2;overflow-wrap:anywhere;max-width:100%}}</style>
+<meta name="planb:content-id" content="ct_d709f8caebf645ac">
 <meta name="planb:topic-key" content="avito-autoload-feed-validation-report-rollback">
-<meta name="planb:evidence-ids" content="claim_4040f2d0b7eb42a0,claim_1c72fe94d2ef4fc7,claim_aafe0e3dd7fd4154,claim_366e605e7c624731,claim_732dd0c18fa84609,claim_0db87139173047a2,claim_ae1cbd40c22b42ee">
+<meta name="planb:evidence-ids" content="claim_b84f325d18bd4875,claim_743cefe0d8f643e5,claim_e221ace83a384a5d,claim_6e5a9eca585f4042,claim_b27399a847b2433d,claim_94ccfab3960e47fc,claim_c799b6ad5d0c4a64,claim_83c6a634d3404c6a,claim_b7e4274f700349c5,claim_bf03f79e52104d06,claim_2b85c8a8a5f14adf">
 <meta name="planb:content-kind" content="owner-commissioned-editorial">
 <meta name="planb:question-id" content="Q18">
-<style id="weekly-mobile-heading">@media(max-width:700px){.wrap > .phead h1{font-size:clamp(28px,8vw,34px);line-height:1.2;overflow-wrap:anywhere;max-width:100%}}</style>
 </head>
 <body>
 <div class="bg"></div>
@@ -59,8 +59,8 @@
   <header class="phead">
     <span class="badge">Практическое руководство</span>
     <h1>Автозагрузка Авито: как подготовить и проверить фид</h1>
-    <p class="sub">Соберите рабочий фид, проверьте изменения до отправки и разберите отчёт. Узнайте, что происходит при удалении позиции и как вернуть её с прежним ID.</p>
-    <div class="meta"><span>Обновлено: <b>16 ноября 2026</b></span><span>Автор: <b>Plan B</b></span><span>Чтение: <b>8 мин</b></span></div>
+    <p class="sub">Соберите каталог, проверьте XML-поля своей категории и изменения до отправки. Разберите отчёт и проверьте карточки после загрузки.</p>
+    <div class="meta"><span>Обновлено: <b>23 ноября 2026</b></span><span>Автор: <b>Plan B</b></span><span>Чтение: <b>11 мин</b></span></div>
   </header>
   <main class="content">
 <p>Автозагрузку Авито начинают с управляемого каталога: откуда берутся данные, как строка связывается с существующей карточкой и что изменится после следующего цикла. Корректно сформированный файл ещё не доказывает, что объявления опубликованы с нужными ценами, фотографиями и наличием.</p>
@@ -91,6 +91,43 @@ PB-TABLE-002  | Стол дуб    | 12900     | 1       | Да</code></pre>
 <p>Это учебная таблица с вымышленными суммами и остатками. Она не является готовым CSV, XML или перечнем обязательных полей Авито. Перед передачей нужны сопоставление с шаблоном, проверенные характеристики, описание и изображения.</p>
 <p>Если стул теперь стоит 5&nbsp;200 рублей, код остаётся <code>PB-CHAIR-001</code>. Сравнение версий должно показать одну ожидаемую правку. Если генератор создал новый код или потерял строку со столом, остановите подготовку и исправьте источник. Проверка разницы до отправки экономит разбор последствий на площадке.</p>
 
+<h2>Возьмите правила именно для своей товарной ветки</h2>
+<p>23 ноября 2026 года мы прочитали <a href="https://www.avito.ru/autoload/documentation/templates/68089?format=xml&amp;language=eng" target="_blank" rel="noopener noreferrer">официальные правила категории «Стулья»</a> и скачали её XML-шаблон. Путь категории — «Для дома и дачи → Мебель и интерьер → Столы и стулья → Стулья». В документации этой ветке соответствует номер 68089. Он помогает повторно найти тот же набор правил.</p>
+<p>Для стула из учебной таблицы теперь можно показать, как каталог превращается в набор параметров. Для стола выберите его собственную ветку и повторите проверку. Сохраните исходный шаблон, дату скачивания и список полей вместе с версией генератора фида.</p>
+<h2>Разделите обязательные поля и условия их заполнения</h2>
+<p>В прочитанной схеме «Стульев» обязательными отмечены <code>Id</code>, <code>Title</code>, <code>Description</code>, <code>Images</code>, <code>Category</code>, <code>Price</code>, <code>GoodsType</code>, <code>AdType</code>, <code>CountryExpedition</code> и <code>GoodsSubType</code>. Проверьте следующие значения и зависимости:</p>
+<ul>
+<li>Для этой ветки в <code>Category</code> указан вариант «Мебель и интерьер», в <code>GoodsType</code> — «Столы и стулья», в <code>GoodsSubType</code> — «Стулья».</li>
+<li>В <code>AdType</code> выберите фактический вид продажи — товар произведён вами или куплен на продажу. Цену <code>Price</code> передавайте целым числом рублей.</li>
+<li>Для <code>CountryExpedition</code> схема содержит отметку об обязательности с 15 ноября 2026 года. Укажите страну происхождения конкретного товара по данным продавца.</li>
+<li><code>Address</code> обязателен, если вы не передаёте координаты. Схема допускает альтернативу — пару <code>Latitude</code> и <code>Longitude</code>.</li>
+<li>У оптовых параметров есть отдельные зависимости. Например, минимальный заказ обязателен при <code>WholesaleType</code> со значением «Да». При заполнении фасовки или ступеней скидки проверьте связанные условия.</li>
+</ul>
+<p>Пометка «обязательный» рядом с полем может сопровождаться условием. Сохраняйте это условие при переносе в таблицу или программу. Перед оплатой и публикацией отдельно подтвердите доступность автозагрузки и параметры аккаунта, где будете размещать товар.</p>
+<h2>Прочитайте XML-каркас перед заполнением</h2>
+<p>Ниже показан сокращённый фрагмент <a href="https://www.avito.ru/web/1/autoload/user-docs/node/68089/template/xml?fieldsType=all&amp;lang=eng" target="_blank" rel="noopener noreferrer">официального XML-шаблона категории «Стулья»</a>. Пустые значения оставлены для заполнения собственными данными. В этом фрагменте выбран вариант с адресом. Для оптовой продажи и дополнительных характеристик возьмите соответствующие поля из полного шаблона.</p>
+<pre><code>&lt;Ads formatVersion="3" target="Avito.ru"&gt;
+  &lt;Ad&gt;
+    &lt;Id&gt;&lt;/Id&gt;
+    &lt;Title&gt;&lt;/Title&gt;
+    &lt;Description&gt;&lt;/Description&gt;
+    &lt;Images&gt;
+      &lt;Image url=""/&gt;
+    &lt;/Images&gt;
+    &lt;Category&gt;&lt;/Category&gt;
+    &lt;Address&gt;&lt;/Address&gt;
+    &lt;Price&gt;&lt;/Price&gt;
+    &lt;GoodsType&gt;&lt;/GoodsType&gt;
+    &lt;AdType&gt;&lt;/AdType&gt;
+    &lt;CountryExpedition&gt;&lt;/CountryExpedition&gt;
+    &lt;GoodsSubType&gt;&lt;/GoodsSubType&gt;
+  &lt;/Ad&gt;
+&lt;/Ads&gt;</code></pre>
+<p>Укажите свой стабильный код в <code>Id</code>, фактические название, описание, адрес и цену. Заполните категорийные значения по схеме и добавьте фотографию конкретного стула. Для товара, уже размещённого вручную, сохраните связь с его номером через <code>AvitoId</code> по описанному выше порядку.</p>
+<p>В XML фотографии передаются внутри <code>Images</code> отдельными элементами <code>Image</code>. У изображения используется один атрибут — <code>url</code> для ссылки или <code>name</code> для файла из архива. Схема «Стульев» указывает JPEG или PNG, до 25 МБ на изображение и до 10 фотографий. Проверьте, что по ссылке открывается или скачивается нужное изображение.</p>
+<p>При подготовке Excel или CSV в общей инструкции используются другие названия — <code>ImageUrls</code> для ссылок и <code>ImageNames</code> для файлов архива. Выбирайте написание и вложенность по формату, который действительно передаёте.</p>
+<p>Этот каркас мы прочитали и разобрали локальным XML-парсером. Для рабочего файла ещё нужны реальные значения, проверка полного набора зависимостей, контроль файла средствами Авито и результат обработки карточки. Пустой шаблон оставьте среди исходных материалов, а каждую подготовленную версию проверяйте отдельно.</p>
+
 <h2>Проверьте данные, формат и разницу версий</h2>
 <p><strong>Данные.</strong> Найдите повторяющиеся коды, пустые значения, недоступные фотографии и расхождения стоимости с источником. Сравните число подготовленных позиций с каталогом. Для каждой пропущенной строки нужна записанная причина; сумма опубликованных и осознанно исключённых позиций должна объяснять исходный ассортимент.</p>
 <p><strong>Формат.</strong> Проверьте файл по актуальным требованиям своей категории. Для XML сначала подтвердите, что парсер читает документ без синтаксических ошибок. Затем отдельно проверьте поля, допустимые значения и зависимости по шаблону. Читаемый XML не означает правильную категорию или заполнение всех необходимых характеристик.</p>
@@ -114,11 +151,11 @@ PB-TABLE-002  | Стол дуб    | 12900     | 1       | Да</code></pre>
 <p>Если файл не получен, проверьте ссылку, доступность и содержимое ответа. Если не принято значение, найдите поле и сверяйте шаблон категории. Если возникла проблема публикации, разбирайте названную кабинетом причину и условия аккаунта. Для поддержки сохраните время цикла, версию файла, код позиции и сообщение. Пароли и ключи доступа в такой пакет не включайте.</p>
 <p>Перед массовой правкой сохраните исходную таблицу, готовый файл, расписание, список действующих объявлений и последний успешный отчёт. Меняйте один понятный набор данных за раз. При неожиданной массовой ошибке приостановите следующие циклы предусмотренным способом и подготовьте исправленную версию со стабильными кодами.</p>
 <p>Возврат старого файла не гарантирует восстановления всех уже изменённых состояний. После исправления снова проверьте отчёт и карточки. Работа закончена, когда количество, значения и статусы совпадают с согласованным планом, а ответственный умеет повторить обновление.</p>
-<p>Редакция Plan B прочитала официальную справку 16 ноября 2026 года. Доступ и обязательные поля выбранной подкатегории сверяйте по своему профилю и её действующему шаблону. Перед передачей аккаунта специалисту полезен <a href="/blog/brif-dlya-avitologa">бриф для авитолога</a>.</p>
+<p>Редакция Plan B сверила правила автозагрузки и XML-шаблон «Стульев» 23 ноября 2026 года. Доступ к функции, права, персональные условия и результат обработки проверьте в своём аккаунте. Перед передачей аккаунта специалисту полезен <a href="/blog/brif-dlya-avitologa">бриф для авитолога</a>.</p>
 
 <h2>Частые вопросы</h2>
 <h3>Есть ли один набор обязательных XML-полей для всех категорий?</h3>
-<p>Используйте действующий шаблон своей категории. Рабочая таблица из статьи объясняет организацию данных и не является схемой импорта Авито.</p>
+<p>Используйте действующий шаблон выбранной ветки. В статье разобраны поля категории «Стулья» на 23 ноября 2026 года и показан сокращённый пустой XML-каркас для заполнения фактическими данными.</p>
 <h3>Можно отправлять только изменённые строки?</h3>
 <p>Для объявлений под управлением автозагрузки исключение позиции из файла снимает её с публикации. Если правите только несколько карточек, оставьте в полном файле остальные позиции, которые должны продолжать показываться.</p>
 <h3>Успешная обработка означает, что всё опубликовано?</h3>
@@ -126,7 +163,7 @@ PB-TABLE-002  | Стол дуб    | 12900     | 1       | Да</code></pre>
 <h3>Как подготовить восстановление после ошибки?</h3>
 <p>Сохраните исходные данные, файл, расписание и список карточек. Если позицию сняли удалением из фида, верните её с прежним ID. После обработки проверьте результат в отчёте и откройте карточку.</p>
 
-<section id="editorial-sources"><h2>Источники и примеры</h2><p>Авторский материал команды Plan B по поручению владельца сайта. Суммы, ассортимент и идентификаторы в примере учебные. Они показывают порядок проверки файла и не представляют схему импорта.</p><p>Официальная справка Авито, прочитана 16 ноября 2026 года:</p><ul><li><a href="https://support.avito.ru/sections/1804" target="_blank" rel="noopener noreferrer">Подключить или отключить автозагрузку</a></li><li><a href="https://support.avito.ru/sections/1820" target="_blank" rel="noopener noreferrer">Настроить автозагрузку</a></li><li><a href="https://support.avito.ru/sections/1801" target="_blank" rel="noopener noreferrer">Работа с объявлениями</a></li><li><a href="https://support.avito.ru/sections/1807" target="_blank" rel="noopener noreferrer">Как пользоваться отчётами</a></li></ul></section>
+<section id="editorial-sources"><h2>Источники и примеры</h2><p>Авторский материал команды Plan B по поручению владельца сайта. Суммы, ассортимент и идентификаторы в примере учебные. Они показывают порядок проверки файла и не представляют схему импорта.</p><p>Официальная справка Авито, прочитана 23 ноября 2026 года:</p><ul><li><a href="https://support.avito.ru/sections/1804" target="_blank" rel="noopener noreferrer">Подключить или отключить автозагрузку</a></li><li><a href="https://support.avito.ru/sections/1820" target="_blank" rel="noopener noreferrer">Настроить автозагрузку</a></li><li><a href="https://support.avito.ru/sections/1801" target="_blank" rel="noopener noreferrer">Работа с объявлениями</a></li><li><a href="https://support.avito.ru/sections/1807" target="_blank" rel="noopener noreferrer">Как пользоваться отчётами</a></li><li><a href="https://www.avito.ru/autoload/documentation" target="_blank" rel="noopener noreferrer">Общая инструкция автозагрузки</a></li><li><a href="https://www.avito.ru/autoload/documentation/templates/68089?format=xml&amp;language=eng" target="_blank" rel="noopener noreferrer">Правила категории «Стулья»</a></li><li><a href="https://www.avito.ru/web/1/autoload/user-docs/category/68089/fields?format=xml&amp;lang=eng" target="_blank" rel="noopener noreferrer">Публичная схема полей «Стульев»</a></li><li><a href="https://www.avito.ru/web/1/autoload/user-docs/node/68089/template/xml?fieldsType=all&amp;lang=eng" target="_blank" rel="noopener noreferrer">XML-шаблон «Стульев»</a></li></ul></section>
 </main>
   <section class="cta glass"><h2>Подготовить управляемую выгрузку</h2><p>Пришлите структуру каталога, категории и способ обновления. Plan B поможет определить проверки и тест, прежде чем менять действующие объявления.</p><div class="btns"><a href="/uslugi/vedenie-avito" class="btn btn-y">Обсудить ведение Авито</a><a href="https://planb-prodvizhenie.ru/uslugi/vedenie-avito" class="btn btn-g">Ведение Авито для бизнеса</a></div></section>
   <section class="more"><h2>Читайте также</h2><div class="more-grid"><a class="more-card glass" href="/blog/skolko-obyavleniy-nuzhno-na-avito"><b>Сколько объявлений нужно бизнесу на Авито</b><span>Практическое руководство</span></a><a class="more-card glass" href="/blog/kak-masshtabirovat-akkaunt-avito"><b>Продвижение Авито по регионам: как расширять бизнес</b><span>Практическое руководство</span></a></div></section>

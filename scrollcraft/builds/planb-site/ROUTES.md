@@ -2,7 +2,7 @@
 
 The executable source of truth is `routes.mjs`.
 
-## Marketing routes: 68
+## Marketing routes: 69
 
 - `/`
 - `/o-kompanii`
@@ -10,12 +10,12 @@ The executable source of truth is `routes.mjs`.
 - `/uslugi/razovaya-nastroyka-avito`
 - `/prodvizhenie-instagram`
 - `/kejsy/` and 15 published case detail routes
-- `/blog/` and 44 article routes
+- `/blog/` and 45 article routes
 - `/video/` and `/otzyvy/`
 
-These routes must each load one consent loader, one Scrollcraft stylesheet/script pair, and one visual-system stylesheet/script pair. The homepage retains `home-depth`; the remaining 67 marketing routes use `site-depth`.
+These routes must each load one consent loader, one Scrollcraft stylesheet/script pair, and one visual-system stylesheet/script pair. The homepage retains `home-depth`; the remaining 68 marketing routes use `site-depth`.
 
-The 30 new-content routes are:
+The 31 new-content routes are:
 
 - `/video/`
 - `/otzyvy/`
@@ -54,6 +54,8 @@ The 30 new-content routes are:
 - `/blog/otricatelnyy-avans-avito-chto-proverit`
 - `/blog/padenie-kontaktov-avito-posle-sokrashcheniya-razmeshcheniya`
 - `/blog/kak-vybrat-avitologa-dlya-bolshogo-kataloga`
+
+- `/blog/kto-otvechaet-pokupatelyam-na-avito-vybor-podryadchika`
 
 They have their own metadata and structured-data contracts instead of a baseline copy.
 
@@ -109,7 +111,7 @@ Sokrat remains outside this redesign. Its application API, auth, payment, analyt
 
 ## Sitemap contract
 
-The expected sitemap contains 71 URLs: the 68 marketing routes, `/sokrat`, `/rekvizity.html`, and `/oferta.html`. Privacy and consent documents remain reachable through site links but are intentionally excluded.
+The expected sitemap contains 72 URLs: the 69 marketing routes, `/sokrat`, `/rekvizity.html`, and `/oferta.html`. Privacy and consent documents remain reachable through site links but are intentionally excluded.
 
 Weekly website batch 2026-10-12: 4 new articles, 2 revisions; 32 canonical blog articles; 56 marketing / 61 active / 59 sitemap URLs. QA fixture lead route and current PD document hashes follow published Mac cutover fef7c180; analytics-consent archived snapshot remains independently pinned.
 
@@ -122,3 +124,5 @@ Weekly website batch 2026-11-02: 2 new articles, 0 revisions; 40 canonical blog 
 Weekly website batch 2026-11-09: 1 new articles, 2 revisions; 41 canonical blog articles; 65 marketing / 70 active / 68 sitemap URLs. New website video embeds are added only when published content is verified and matches the page intent.
 
 Weekly website batch 2026-11-16: 3 new articles, 2 revisions; 44 canonical blog articles; 68 marketing / 73 active / 71 sitemap URLs. New website video embeds are added only when published content is verified and matches the page intent.
+
+Weekly website batch 2026-11-23: 1 new articles, 7 revisions; 45 canonical blog articles; 69 marketing / 74 active / 72 sitemap URLs. New website video embeds are added only when published content is verified and matches the page intent.

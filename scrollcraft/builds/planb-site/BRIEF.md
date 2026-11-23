@@ -8,8 +8,8 @@ The harness is local and side-effect-free. It never sends a lead, never loads li
 
 ## Scope
 
-- 68 marketing routes: homepage, service pages, company page, case routes, 45 blog routes (index plus 44 articles), video library and reviews page.
-- 30 content routes with metadata validation independent of the baseline; exact list in `routes.mjs`.
+- 69 marketing routes: homepage, service pages, company page, case routes, 46 blog routes (index plus 45 articles), video library and reviews page.
+- 31 content routes with metadata validation independent of the baseline; exact list in `routes.mjs`.
 - 15 self-hosted H.264/AAC videos (11 topical videos and four testimonials) with posters, Russian captions, source links, published-period context, and no autoplay.
 - 5 current legal routes: rendered and checked, but kept free of analytics and motion code.
 - 19 immutable files compared byte-for-byte with `/Users/konstantin/content-factory/planb-landing`:
@@ -46,3 +46,5 @@ Weekly website batch 2026-11-02: 2 new articles, 0 revisions; 40 canonical blog 
 Weekly website batch 2026-11-09: 1 new articles, 2 revisions; 41 canonical blog articles; 65 marketing / 70 active / 68 sitemap URLs. New website video embeds are added only when published content is verified and matches the page intent.
 
 Weekly website batch 2026-11-16: 3 new articles, 2 revisions; 44 canonical blog articles; 68 marketing / 73 active / 71 sitemap URLs. New website video embeds are added only when published content is verified and matches the page intent.
+
+Weekly website batch 2026-11-23: 1 new articles, 7 revisions; 45 canonical blog articles; 69 marketing / 74 active / 72 sitemap URLs. New website video embeds are added only when published content is verified and matches the page intent.

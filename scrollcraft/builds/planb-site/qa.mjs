@@ -85,6 +85,9 @@ const HISTORICAL_CASE_ROUTES = [
 ];
 const BASELINE_DRIFT_FIELDS = new Set(["title", "description", "jsonld"]);
 const BASELINE_DRIFT_ALLOWLIST = new Map([
+  ["/blog/stoimost-kontakta-na-avito", new Set(["jsonld"])],
+  ["/blog/statistika-avito-crm-sdelki", new Set(["jsonld"])],
+  ["/blog/audit-akkaunta-avito-pered-prodvizheniem", new Set(["jsonld"])],
   ["/blog/bonusy-avito-uslugi-proverka-usloviy", new Set(["jsonld"])],
   ["/blog/sravnenie-tarifov-vedeniya-avito", new Set(["jsonld"])],
   // Owner-commissioned client articles 2026-10-06.
@@ -362,7 +365,7 @@ function screenshotName(route) {
 }
 
 async function staticAudit() {
-  check(MARKETING_ROUTES.length === 68, "scope.marketing", `expected 68, got ${MARKETING_ROUTES.length}`);
+  check(MARKETING_ROUTES.length === 69, "scope.marketing", `expected 69, got ${MARKETING_ROUTES.length}`);
   check(CURRENT_LEGAL_ROUTES.length === 5, "scope.current-legal", `expected 5, got ${CURRENT_LEGAL_ROUTES.length}`);
   check(VERSIONED_LEGAL_FILES.length === 6, "scope.versioned-legal", `expected 6, got ${VERSIONED_LEGAL_FILES.length}`);
   check(REDIRECT_CONTRACTS.length === 4, "scope.redirects", `expected 4, got ${REDIRECT_CONTRACTS.length}`);

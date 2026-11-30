@@ -1,4 +1,5 @@
 export const MARKETING_ROUTES = [
+  "/blog/garantiya-zayavok-avitologa-proverka-usloviy",
   "/blog/kto-otvechaet-pokupatelyam-na-avito-vybor-podryadchika",
   "/blog/otricatelnyy-avans-avito-chto-proverit",
   "/blog/padenie-kontaktov-avito-posle-sokrashcheniya-razmeshcheniya",
@@ -81,6 +82,7 @@ export const CURRENT_LEGAL_ROUTES = [
 export const ACTIVE_ROUTES = [...MARKETING_ROUTES, ...CURRENT_LEGAL_ROUTES];
 
 export const NEW_CONTENT_ROUTES = [
+  "/blog/garantiya-zayavok-avitologa-proverka-usloviy",
   "/blog/kto-otvechaet-pokupatelyam-na-avito-vybor-podryadchika",
   "/blog/otricatelnyy-avans-avito-chto-proverit",
   "/blog/padenie-kontaktov-avito-posle-sokrashcheniya-razmeshcheniya",

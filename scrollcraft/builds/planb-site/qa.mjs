@@ -38,11 +38,13 @@ const CURRENT_BASELINE_PAGE_CONTRACTS = new Map([
   ["/oferta.html", { sha256: "5d9e8746426206f9eab79da3d631cf4d0bd9138295024a66a2afcdcc0c8b6b60", consentLoaderCount: 1 }]
 ]);
 // Owner-approved published motion release75cae9e, including the prior lead-quality repair. Only these
-// exact form candidates may differ from the protected fef7c180 source release.
+// exact candidates may differ from the protected fef7c180 source release.
+// Owner task04Dec adds only participation certificates on company page and a home link; both candidate hashes are explicit.
 // The source hashes above remain mandatory for the baseline itself.
 const APPROVED_CANDIDATE_REVISION = "planb-site-motion-20261029-75cae9e";
 const APPROVED_CANDIDATE_PAGE_CONTRACTS = new Map([
-  ["/", { sha256: "2190c17d0fb8b374f28246585741fe10684c933dcbc2607eba32712ccbc88592", sourceSha256: "e9d056f25d7d07b7b8395a1abab0d2c94cc40cd7cbbbe1d984a881aedec0897d" }],
+  ["/o-kompanii", { sha256: "fcd6c77b1b0571adf8d7a2cecac2cc9cefba2f247dfa74b51feaa0091a760bd7", sourceSha256: "8349434aed38908ba31be8bc58f5d67bd2aeb34d03b64ba82193b3119c3b0353" }],
+  ["/", { sha256: "a32509c8c0e6240f0ed33a8790f72ee00eec1fe914374ddecdf6a560f0f25744", sourceSha256: "e9d056f25d7d07b7b8395a1abab0d2c94cc40cd7cbbbe1d984a881aedec0897d" }],
   ["/uslugi/vedenie-avito", { sha256: "92337fa0c2cb8625e49ab038d88261d23dff78fbe6fb14c6a4665291c77455b0", sourceSha256: "409d22eec6c92dc115ed1798733e85f629e63ac859dadb0b7fcad43dd7b8a496" }],
   ["/uslugi/razovaya-nastroyka-avito", { sha256: "57b175ae3971ae8c915a7daa9a4dbdaa16cb052479562d4e03dde3f53ceab302", sourceSha256: "2355fee3906fe914606068e0e14f8d11a5bf4cd3300e7ee470c0265797635990" }]
 ]);
@@ -756,9 +758,11 @@ async function staticAudit() {
   check(expectedSitemap.every(url => sitemapUrls.includes(url)), "sitemap.missing", expectedSitemap.filter(url => !sitemapUrls.includes(url)).join(", "));
   check(sitemapUrls.every(url => expectedSitemap.includes(url)), "sitemap.unexpected", sitemapUrls.filter(url => !expectedSitemap.includes(url)).join(", "));
   const sitemapLastmods = new Map([...sitemap.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)].map(match => [match[1], match[2]]));
-  for (const route of ["/", "/video/"]) {
+  // Exact lastmod dates for owner-requested certificate maintenance04Dec.
+  // The unchanged video-library contract retains its historical date.
+  for (const [route, lastmod] of [["/", "2026-12-04"], ["/o-kompanii", "2026-12-04"], ["/video/", "2026-09-28"]]) {
     const url = expectedCanonical(route);
-    check(sitemapLastmods.get(url) === "2026-09-28", "sitemap.lastmod", `${url}: ${sitemapLastmods.get(url) || "missing"}`);
+    check(sitemapLastmods.get(url) === lastmod, "sitemap.lastmod", `${url}: expected ${lastmod}, got ${sitemapLastmods.get(url) || "missing"}`);
   }
   for (const route of ["/kejsy/", ...CASE_DETAIL_ROUTES]) {
     const url = expectedCanonical(route);

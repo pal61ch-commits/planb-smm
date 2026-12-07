@@ -1,4 +1,8 @@
 export const MARKETING_ROUTES = [
+  "/blog/novyy-avitolog-predlagaet-drugoy-profil",
+  "/blog/pifagor-platnoe-prodvizhenie-avito-byudzhet",
+  "/blog/otchet-avitologa-kak-proverit-tsifry-i-raboty",
+  "/blog/prodazha-dvigateley-avito-foto-nomera-kontakty",
   "/blog/garantiya-zayavok-avitologa-proverka-usloviy",
   "/blog/kto-otvechaet-pokupatelyam-na-avito-vybor-podryadchika",
   "/blog/otricatelnyy-avans-avito-chto-proverit",
@@ -82,6 +86,10 @@ export const CURRENT_LEGAL_ROUTES = [
 export const ACTIVE_ROUTES = [...MARKETING_ROUTES, ...CURRENT_LEGAL_ROUTES];
 
 export const NEW_CONTENT_ROUTES = [
+  "/blog/novyy-avitolog-predlagaet-drugoy-profil",
+  "/blog/pifagor-platnoe-prodvizhenie-avito-byudzhet",
+  "/blog/otchet-avitologa-kak-proverit-tsifry-i-raboty",
+  "/blog/prodazha-dvigateley-avito-foto-nomera-kontakty",
   "/blog/garantiya-zayavok-avitologa-proverka-usloviy",
   "/blog/kto-otvechaet-pokupatelyam-na-avito-vybor-podryadchika",
   "/blog/otricatelnyy-avans-avito-chto-proverit",

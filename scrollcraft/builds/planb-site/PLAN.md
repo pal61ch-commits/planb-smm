@@ -100,3 +100,5 @@ Weekly website batch 2026-11-23: 1 new articles, 7 revisions; 45 canonical blog 
 Weekly website batch 2026-11-30: 1 new articles, 1 revisions; 46 canonical blog articles; 70 marketing / 75 active / 73 sitemap URLs. New website video embeds are added only when published content is verified and matches the page intent.
 
 Weekly website batch 2026-12-07: 4 new articles, 0 revisions; 50 canonical blog articles; 74 marketing / 79 active / 77 sitemap URLs. New website video embeds are added only when published content is verified and matches the page intent.
+
+Weekly website batch 2026-12-14: 5 new articles, 2 revisions; 55 canonical blog articles; 79 marketing / 84 active / 82 sitemap URLs. New website video embeds are added only when published content is verified and matches the page intent.

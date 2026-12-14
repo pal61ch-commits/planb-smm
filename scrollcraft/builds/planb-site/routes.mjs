@@ -1,4 +1,9 @@
 export const MARKETING_ROUTES = [
+  "/blog/besplatnyy-razbor-ili-platnyy-audit-avito",
+  "/blog/oblozhka-i-zagolovok-avito-odno-predlozhenie",
+  "/blog/tsena-v-obyavlenii-avito-i-otvet-prodavtsa",
+  "/blog/obyavlenie-bankrotstvo-avito-do-posle",
+  "/blog/analiz-obyavleniy-konkurentov-avito",
   "/blog/novyy-avitolog-predlagaet-drugoy-profil",
   "/blog/pifagor-platnoe-prodvizhenie-avito-byudzhet",
   "/blog/otchet-avitologa-kak-proverit-tsifry-i-raboty",
@@ -86,6 +91,11 @@ export const CURRENT_LEGAL_ROUTES = [
 export const ACTIVE_ROUTES = [...MARKETING_ROUTES, ...CURRENT_LEGAL_ROUTES];
 
 export const NEW_CONTENT_ROUTES = [
+  "/blog/besplatnyy-razbor-ili-platnyy-audit-avito",
+  "/blog/oblozhka-i-zagolovok-avito-odno-predlozhenie",
+  "/blog/tsena-v-obyavlenii-avito-i-otvet-prodavtsa",
+  "/blog/obyavlenie-bankrotstvo-avito-do-posle",
+  "/blog/analiz-obyavleniy-konkurentov-avito",
   "/blog/novyy-avitolog-predlagaet-drugoy-profil",
   "/blog/pifagor-platnoe-prodvizhenie-avito-byudzhet",
   "/blog/otchet-avitologa-kak-proverit-tsifry-i-raboty",

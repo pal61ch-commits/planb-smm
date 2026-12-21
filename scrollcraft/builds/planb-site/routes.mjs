@@ -1,5 +1,4 @@
 export const MARKETING_ROUTES = [
-  "/blog/kak-vybrat-avitologa-dlya-tekstov-i-foto",
   "/blog/besplatnyy-razbor-ili-platnyy-audit-avito",
   "/blog/oblozhka-i-zagolovok-avito-odno-predlozhenie",
   "/blog/tsena-v-obyavlenii-avito-i-otvet-prodavtsa",
@@ -92,7 +91,6 @@ export const CURRENT_LEGAL_ROUTES = [
 export const ACTIVE_ROUTES = [...MARKETING_ROUTES, ...CURRENT_LEGAL_ROUTES];
 
 export const NEW_CONTENT_ROUTES = [
-  "/blog/kak-vybrat-avitologa-dlya-tekstov-i-foto",
   "/blog/besplatnyy-razbor-ili-platnyy-audit-avito",
   "/blog/oblozhka-i-zagolovok-avito-odno-predlozhenie",
   "/blog/tsena-v-obyavlenii-avito-i-otvet-prodavtsa",
